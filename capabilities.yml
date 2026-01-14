@@ -1,0 +1,22 @@
+project:
+  name: Master_Brain
+  description: "Zentrales Wissens- und Steuerungssystem fuer Activi-AI"
+  version: "0.1.0-mvp"
+  org: Activi-AI
+  status: mvp
+
+capabilities:
+  knowledge_management:
+    status: planned
+    priority: P0
+  policy_enforcement:
+    status: planned
+    priority: P0
+  audit_trail:
+    status: planned
+    priority: P1
+
+quality_gates:
+  required:
+    - docs/PROJECT_BRIEF.md
+    - capabilities.yml
